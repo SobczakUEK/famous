@@ -1,6 +1,6 @@
 # Till Lindemann
 
-![Till Lindemann](https://upload.wikimedia.org/wikipedia/commons/4/49/Till_Lindemann_2018.jpg)
+![Till Lindemann](https://www.metaltalk.net/wp-content/uploads/2025/11/Till-Lindemann-OVO-Arena-Wembley-4-November-2025-Photo-Manuela-Langotsch.jpg)
 
 ## Description
 Till Lindemann is a German singer, songwriter, and poet, best known as the lead vocalist and frontman of the industrial metal band Rammstein. Born on January 4, 1963, in Leipzig, East Germany, Lindemann developed a deep, distinctive voice that has become a signature element of Rammstein's sound. His performances are often theatrical, incorporating pyrotechnics and elaborate stage effects, which have earned the band international recognition.
